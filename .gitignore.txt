@@ -1,0 +1,13 @@
+# Python caches and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Local Vector Database 
+research_db/
+
+# Generated output files
+references.bib
+review.md
